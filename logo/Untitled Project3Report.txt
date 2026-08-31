@@ -1,0 +1,54 @@
+Report created: 
+	5/22/2026	9:15:19 PM
+
+Project name: Untitled Project3.aep
+
+Source files collected to: 
+	D:\work\logo\logo
+
+Source files collected: For selected comps
+
+Collected comps:  
+	ستوري بورد UN logo-01
+	logo
+	type
+	
+Number of collected files:  1
+
+Size of collected files:  284 KB
+
+Collected source files: 
+	D:\work\1\m\files\ستوري بورد UN logo-01.ai
+	
+Rendering plug-ins:
+	Classic 3D
+	
+Effects used:  11
+
+Effect:  CC Light Sweep
+	
+Effect:  Corner Pin
+	
+Effect:  Deep Glow 2
+	
+Effect:  Exposure
+	
+Effect:  Fast Box Blur
+	
+Effect:  Fill
+	
+Effect:  Gaussian Blur
+	
+Effect:  Gaussian Blur (Legacy)
+	
+Effect:  Keylight (1.2)
+	
+Effect:  Luma Key
+	
+Effect:  Slider Control
+	
+
+Layer:  Text Layer
+	External dependencies:  
+		Font family: “Cairo”, Font style: “Medium”
+
